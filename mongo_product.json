@@ -1,0 +1,20 @@
+{
+  "_id": 1,
+  "name": "Smartphone X",
+  "price": 15000.00,
+  "reviews": [
+    {
+      "user_email": "ivan@example.com",
+      "rating": 5,
+      "text": "Great phone",
+      "created_at": "2024-11-20T12:30:00Z"
+    },
+    {
+      "user_email": "olga@example.com",
+      "rating": 4,
+      "text": "Good price and quality",
+      "created_at": "2024-11-21T09:10:00Z"
+    }
+  ],
+  "recommended": [2, 5, 7]
+}

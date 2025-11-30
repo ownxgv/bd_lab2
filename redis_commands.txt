@@ -1,0 +1,10 @@
+SET cart:1001 "[101, 304, 202]"
+GET cart:1001
+SET cart:1001 "[101, 304, 202, 505]"
+DEL cart:1001
+
+LPUSH cartlist:1001 101
+LPUSH cartlist:1001 304
+LPUSH cartlist:1001 202
+LRANGE cartlist:1001 0 -1
+DEL cartlist:1001
